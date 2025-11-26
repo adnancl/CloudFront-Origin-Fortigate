@@ -1,0 +1,9 @@
+aws_region               = "us-east-1"
+stack_name               = "aws-ipranges-api"
+aws_services             = ["CLOUDFRONT_ORIGIN_FACING"]
+python_runtime           = "python3.13"
+cpu_architecture         = "arm64"
+enable_ipv6              = true
+viewer_protocol_policy   = "redirect-to-https"
+cache_policy             = "CachingDisabled"
+response_header_policy   = "SecurityHeadersPolicy"
